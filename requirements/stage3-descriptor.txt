@@ -1,0 +1,9 @@
+# Stage 3 — VLAD descriptor, PCA-whitening, cosine ranking.
+# No PyTorch and no scikit-learn: VLAD, PCA-whitening and cosine k-means are
+# implemented in src/agg/ on numpy alone.
+# Versions as used for the reported results (Python 3.11.13).
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.0.5
+pyarrow==25.0.0
+matplotlib==3.10.9

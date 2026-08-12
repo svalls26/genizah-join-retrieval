@@ -1,0 +1,10 @@
+# Stage 1 — line segmentation, ink localisation, patch placement.
+# Versions as used for the reported results (Python 3.11.13).
+kraken==7.0.2
+torch==2.10.0
+opencv-python-headless==5.0.0.93
+scikit-image==0.25.2
+numpy==2.4.6
+pandas==3.0.5
+pyarrow==25.0.0
+pillow==12.3.0
